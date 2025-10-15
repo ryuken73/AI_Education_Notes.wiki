@@ -1,6 +1,6 @@
 Welcome to the AI_Education_Notes wiki!
 
-1일차
+#1일차
 
 ## chatgpt 사용법
 - chatgpt 프로젝트 -> grok에도 있는 듯
@@ -31,3 +31,10 @@ Welcome to the AI_Education_Notes wiki!
 - 에이전트는 텍스트로 어떤 액션을 하는 것
 
   예) Gamma에서 만들어진 ppt를 수정할 때, 에이전트를 통해 명령을 해서 문서를 수정한다.
+
+
+**프롬프트도 AI가 만들게 하자**
+
+# 2일차
+## 개요
+- AI의 특성을 고려한 개발의 차이점을 명심하자. (AI가 판단하고 생성하게 하자)
