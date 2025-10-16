@@ -58,3 +58,41 @@ Welcome to the AI_Education_Notes wiki!
 **2일차 강의 대본을 저장하기 위해 notion 계정생성 -> 구글계정 사용
 
 # 3일차
+
+## Agent 모드
+- agent -> 도구를 사용해서 액션을 한다.
+- chatgpt agent 한번 써보자 (gmail 연결)
+- notion ai사용해서 문서 수정(예제 추가해줘 같은..)
+
+## MCP
+- AI 인터페이스 프로토콜
+
+## AI Agent
+- 계획
+- 실행
+- 도구
+- 기억
+- 검토
+
+# AI Agent 실습
+- Agent는 대부분 채팅형태의 명령을 분석하고 진행하게 되어있다.
+- Memory : 단기 채팅 내용만 저장, **장기 기억(문서요약본)은 tool을 사용(DB)
+- Tool description이 AI Model이 어떤 것을 참조할 것인지를 판단한다.
+- Tool의 파라미터(예를 들어API)를 AI가 채어줄 수 있다.
+
+
+참고: 오픈웨더 가입 : ryuken73@gmail.com, 암호는 WiSE 암호
+      날씨가져오기와 지오코딩(위경도 Get)
+
+
+**인프라 정보 에이전트
+- 이 IP를 가진 장비 정보 알려줘
+- WiSE 시스템 정보 에이전트
+
+
+**사내 정보 에이전트
+- 전화번호 검색(직원)
+- 오늘의 식단
+- 업무담당자 라우팅(업무분장 자료 참조)
+
+
